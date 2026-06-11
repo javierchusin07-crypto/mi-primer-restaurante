@@ -1,0 +1,36 @@
+/* Cambiamos el fondo de la página y la letra */
+body {
+    background-color: #2b1d12; /* Color café oscuro elegante */
+    color: #f5f5f5; /* Letras de color crema claro */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center; /* Centramos todo el contenido */
+    padding: 20px;
+}
+
+/* Diseñamos las listas del menú */
+ul {
+    list-style: none; /* Quitamos los puntitos negros */
+    padding: 0;
+}
+
+li {
+    margin: 10px 0;
+    font-size: 1.2rem;
+}
+/* Diseñamos el botón de pedidos */
+.boton-pedido {
+    display: inline-block;
+    background-color: #25d366; /* Verde oficial de WhatsApp */
+    color: white;
+    text-decoration: none; /* Quitamos la línea de subrayado */
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 25px; /* Bordes redondeados modernos */
+    margin: 15px 0 30px 0;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2); /* Sombra elegante */
+}
+
+/* Efecto cuando pasas el mouse por encima */
+.boton-pedido:hover {
+    background-color: #128c7e; /* Verde más oscuro */
+}
